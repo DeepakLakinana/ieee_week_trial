@@ -13,14 +13,6 @@ const nextConfig: NextConfig = {
       ],
     }];
   },
-  async rewrites() {
-    return {
-      beforeFiles: [
-        { source: '/ieee-week', destination: '/ieee-week-landing.html' },
-        { source: '/ieee-week/', destination: '/ieee-week-landing.html' },
-      ],
-    };
-  },
   async redirects() {
     return [
       {
@@ -50,6 +42,7 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  experimental: { agentUpgrade: "security" },
 };
 
 export default nextConfig;
